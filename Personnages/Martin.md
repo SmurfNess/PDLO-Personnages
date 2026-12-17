@@ -16,7 +16,7 @@ Mais pas sans s'équiper pour ressemble le plus possible à une personne normale
 
 Iel découvrir des informations concernant [[Stahlzunft Higar|Stahlzunft]] qui l'amenèrent à la ville de [[Barkerville]] où iel rencontra la famille éponyme qui possédait la ville et dont les ancêtres avaient embauché le fragment de son passé. Le lien entre [[Stahlzunft Higar|Stahlzunft]] et Martin se faisait de plus en plus tangible, était-il son maitre, son père, ou simplement lui avait-il transmis sa mémoire par un quelconque procédé.
 
-Les [[Barkervilles]] cependant n'étaient pas très coopérant, iels semblaient inquiets que l'on s'intéresse à leurs liens avec [[Stahlzunft Higar|Stahlzunft]]. Martin décida d'enquêter discrètement dans leur manoir sans leur consentement mais quelque chose se produit et iel se réveilla dans une prison
+Les [[Barkervilles]] cependant n'étaient pas très coopérant, iels semblaient inquiets que l'on s'intéresse à leurs liens avec [[Stahlzunft Higar|Stahlzunft]]. Martin décida d'enquêter discrètement dans leur manoir sans leur consentement mais quelque chose se produit et iel se réveilla dans une prison, réveillé par les pas d'un groupe d'aventurier improbable : [[Isaline Longsaut|Isaline]] le lapin paladin du Polatouche, [[Eliriel]] le guerrier qui
 
 # Besace
 
