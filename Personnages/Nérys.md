@@ -29,3 +29,12 @@ Non renseignée.
 > - **Nombre de charges :** -
 > - **Rechargement :** -
 > - **Fonctionnement :** tba
+
+> [!note]
+> ### Bouteille de vin de rose
+>
+> - **Description :** une longue bouteille carré contenant un liquide rosée transparent dans lequel ondule des pétales de rose
+> - **Nombre de charges :** 6
+> - **Rechargement :** aucun
+> - **Fonctionnement :** La bouteille contient 6 doses de vin de rose de Goline, la mémé de Carradoon. 
+Le boire vous emmitoufle le coeur d'affection grand-maternelle, vous immunisant au tentative de charme. Il vous rend cependant vulnérable aux grand-mères
