@@ -4,7 +4,7 @@
 
 # Description
 
-C'est une tieffeline très douce à la peau blieu avec un vitiligo.
+C'est une tieffeline très douce à la peau bleu avec un vitiligo.
 
 Nérys a appris les codes sociaux par observation. Elle éprouve des difficultés à sociabiliser avec les humains et se sent plus à l'aise dans la nature et avec les animaux.
 
