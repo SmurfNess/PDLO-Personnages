@@ -9,7 +9,7 @@ Une armure huileuse dont le visage masquée laisse parfois entrevoir un regard i
 # Histoire
 
 Martin ignore son véritable nom, ce dont il se souvient c'est la masse informe qu'il était avant que des souvenirs s'immiscent dans son esprit.
-Se souvenant peu à peu comment se déplacer comme un humain, comment se tenir sur deux pieds, s'habiller
+Se souvenant peu à peu comment se déplacer comme un humain, comment se tenir sur deux pieds, s'habiller, parler. Son esprit se remplissait de schéma
 
 # Besace
 
