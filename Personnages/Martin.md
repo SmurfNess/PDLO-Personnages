@@ -4,7 +4,7 @@
 
 # Description
 
-Une armure huileuse dont le visage masquée laisse parfois entrevoir un
+Une armure huileuse dont le visage masquée laisse parfois entrevoir un regard iradiant une lumière verte
 
 # Histoire
 
