@@ -11,10 +11,12 @@ Une armure huileuse dont le visage masquée laisse parfois entrevoir un regard i
 Martin ignore son véritable nom, ce dont iel se souvient c'est la masse informe qu'iel était avant que des souvenirs s'immiscent dans son esprit.
 Se souvenant peu à peu comment se déplacer comme un humain, comment se tenir sur deux pieds, s'habiller, parler. Son esprit se remplissait de schéma, de notion de magie appliquée, de runes tout en entendant un nom revenir sans cesse : [[Stahlzunft Higar|Stahlzunft]].
 
-Iel finit par partir à la recherche de la signification de ce nom qui était gravé dans son casque.
+Iel finit par partir à la recherche de la signification de ce nom qui était également gravé dans son casque.
 Mais pas sans s'équiper pour ressemble le plus possible à une personne normale, couvrant son corps de part d'armure qu'il retrouva dans les ruines qui lui servait de refuge. iel découvrit que les propriété acide de son corps pouvait être maitrisée, manipulé même. iel appris à maitriser l'acidité de son corps, produire des réactifs, changer sa température, la force exercé, iel pouvait même  faire utiliser des minuscules pseudopodes pour les travaux de précision. Son corps devint un merveilleux atelier mobile, avec un inconvénient cependant. Ces travaux de conception requéraient toute son attention a-t-elle point qu'iel lui arrivait d'y restait plusieurs heures voir journée en perdant complètement conscience de ce qui l'entourait.
 
-Iel découvrir des informations concernant [[Stahlzunft Higar|Stahlzunft]] qui l'amenèrent à la ville de [[Barkerville]] où iel rencontra la famille éponyme qui possédait la ville et dont les ancêtres avaient embauché le fragment de son passé. Le lien entre [[Stahlzunft Higar|Stahlzunft]] et Martin se faisait de plus en plus tangible, était ce son maitre,
+Iel découvrir des informations concernant [[Stahlzunft Higar|Stahlzunft]] qui l'amenèrent à la ville de [[Barkerville]] où iel rencontra la famille éponyme qui possédait la ville et dont les ancêtres avaient embauché le fragment de son passé. Le lien entre [[Stahlzunft Higar|Stahlzunft]] et Martin se faisait de plus en plus tangible, était il son maitre, son père, ou simplement lui avait-il transmis sa mémoire par un quelconque procédé.
+
+Les [[Barkervilles]] cependant n'étaient pas très co
 
 # Besace
 
