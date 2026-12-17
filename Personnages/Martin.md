@@ -14,7 +14,7 @@ Se souvenant peu à peu comment se déplacer comme un humain, comment se tenir s
 Iel finit par partir à la recherche de la signification de ce nom qui était gravé dans son casque.
 Mais pas sans s'équiper pour ressemble le plus possible à une personne normale, couvrant son corps de part d'armure qu'il retrouva dans les ruines qui lui servait de refuge. iel découvrit que les propriété acide de son corps pouvait être maitrisée, manipulé même. iel appris à maitriser l'acidité de son corps, produire des réactifs, changer sa température, la force exercé, iel pouvait même  faire utiliser des minuscules pseudopodes pour les travaux de précision. Son corps devint un merveilleux atelier mobile, avec un inconvénient cependant. Ces travaux de conception requéraient toute son attention a-t-elle point qu'iel lui arrivait d'y restait plusieurs heures voir journée en perdant complètement conscience de ce qui l'entourait.
 
-Iel découvrir des informations concernant [[Stahlzunft Higar|Stahlzunft]] qui l'amenère
+Iel découvrir des informations concernant [[Stahlzunft Higar|Stahlzunft]] qui l'amenèrent à la ville de [[Barkerville]] où iel rencontra la famille éponyme qui possédait la ville et dont les ancêtres avaient embauché le fragment de so
 
 # Besace
 
