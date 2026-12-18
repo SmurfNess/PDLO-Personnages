@@ -40,6 +40,6 @@ Guerenas semble avoir fait ses preuves à [[Barkerville]] puisque [[Jak Brightee
 >   **3e conte **: Les dagues d'os : action bonus invoque une dague d'os pour un round, infligeant 2d4dégats psychique (4charges par jour)
 >   **4e conte** : esprit vigilant : une fois par jour - pendant un repos long permet de voyage sous forme éthéré incapable d'interagir avec le monde physique
 >   **5e conte** : Illusion brulante : passif permets aux illusion infligeant des dégat d'infliger des dégats de feu au lieu de dégat psychique
->   **6e conte** : Ami de voyageur : une fois par jour 1 action
+>   **6e conte** : Ami de voyageur : une fois par jour 1 action permets d'invoquer un oeil scrutateur
 
 # NOTA BENE
