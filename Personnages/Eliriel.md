@@ -8,7 +8,7 @@
 
 # Histoire
 
-enfant non désiré, abandonné comme tant d’autres aux portes du temple, Eliriel fut recueilli par les adeptes du temple de Moraghor et fut confié aux soins de Meniel, mentor d’une classe de 4 enfants orphelins auxquels s’ajouta Eliriel.  
+Tel un enfant non désiré, abandonné comme tant d’autres aux portes du temple, Eliriel fut recueilli par les adeptes du temple de Moraghor et fut confié aux soins de Meniel, mentor d’une classe de 4 enfants orphelins auxquels s’ajouta Eliriel.  
 Meniel n’était pas le meilleur pour choisir les noms des orphelins mais un excellent professeur.
 
 Ainsi Eliriel, Oriel, Deliel, Elfiel et Driel grandir ensemble dans un semblant de foyer. On les éduqua, leur inculqua la discipline tout en leur donnant une formation dans les arts martiaux, les arcanes et les religions, ce qui les développa spirituellement.  

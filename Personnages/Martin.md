@@ -25,3 +25,5 @@ Dans leur exploration et fuite du manoir des [[Barkervilles]], le groupe insolit
 
 
 # Loot
+
+Tu peux avoir travaillé sur un ou deux objets magiques depuis ta dernière apparition n'hésite pas à me balancer les nom par Thibault voyageur
