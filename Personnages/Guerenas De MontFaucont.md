@@ -35,6 +35,8 @@ Guerenas semble avoir fait ses preuves à [[Barkerville]] puisque [[Jak Brightee
 > - **Description :** Un livre de contes imprégnés de l'essence d'un dieu
 > - **Nombre de charges :** 1D8 x BM 
 > - **Rechargement :** a  Minuit
-> - 1er conte
+> - 1er conte : Les enfants de Jes - métamorphose
+>   2e conte : Confiance incarnée : action : zone de vérité limité
+>   3e conte : Les dagues d'os : action bonus invoque in
 
 # NOTA BENE
