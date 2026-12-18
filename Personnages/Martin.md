@@ -74,7 +74,7 @@ Vous pouvez marcher sur les murs et plafonds à la moitié de votre vitesse
 **Armure arcanique**
 
 Transforme ton armure en équipement magique servant notamment de focaliseur d'incantation. Elle peut remplacer les membres manquants et supprime ses éventuelles exigences de Force.
-Dans le cas de Martin, son armure n'est pas considéré comme de l'équipement dans le cadre de la capacité Amorphe, en revanche elle ne peut être adapté
+Dans le cas de Martin, son armure n'est pas considéré comme de l'équipement dans le cadre de la capacité Amorphe, en revanche elle ne peut pas être utilisé dans le cadre de la capacité Transformation de soi en masse informe ou lors de l'emploi du pseudopode
 
 **Lanceur de foudre** — _Lightning Launcher_
 
