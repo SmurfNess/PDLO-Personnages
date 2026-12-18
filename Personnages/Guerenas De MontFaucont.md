@@ -39,6 +39,7 @@ Guerenas semble avoir fait ses preuves à [[Barkerville]] puisque [[Jak Brightee
 >   **2e conte** : Confiance incarnée : action : zone de vérité limité
 >   **3e conte **: Les dagues d'os : action bonus invoque une dague d'os pour un round, infligeant 2d4dégats psychique (4charges par jour)
 >   **4e conte** : esprit vigilant : pendant un repos long permet de voyage sous forme éthéré incapable d'interagir avec le monde physique
->   **5e conte** : Illusion brulante : permets aux illusion infligeant des dégat
+>   **5e conte** : Illusion brulante : permets aux illusion infligeant des dégat d'infliger des dégats de feu au lieu de dégat psychique
+>   **6e conte** : Ami de voyageur :
 
 # NOTA BENE
