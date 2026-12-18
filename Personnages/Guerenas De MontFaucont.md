@@ -35,11 +35,11 @@ Guerenas semble avoir fait ses preuves à [[Barkerville]] puisque [[Jak Brightee
 > - **Description :** Un livre de contes imprégnés de l'essence d'un dieu
 > - **Nombre de charges :** 1D8 x BM 
 > - **Rechargement :** a  Minuit
-> - **1er conte** : Les enfants de Jes - métamorphose
->   **2e conte** : Confiance incarnée : action : zone de vérité limité
+> - **1er conte** : Les enfants de Jes - passif - métamorphose
+>   **2e conte** : Confiance incarnée : une fois par jour 1 action  : zone de vérité limité
 >   **3e conte **: Les dagues d'os : action bonus invoque une dague d'os pour un round, infligeant 2d4dégats psychique (4charges par jour)
->   **4e conte** : esprit vigilant : pendant un repos long permet de voyage sous forme éthéré incapable d'interagir avec le monde physique
->   **5e conte** : Illusion brulante : permets aux illusion infligeant des dégat d'infliger des dégats de feu au lieu de dégat psychique
->   **6e conte** : Ami de voyageur :
+>   **4e conte** : esprit vigilant : une fois par jour - pendant un repos long permet de voyage sous forme éthéré incapable d'interagir avec le monde physique
+>   **5e conte** : Illusion brulante : passif permets aux illusion infligeant des dégat d'infliger des dégats de feu au lieu de dégat psychique
+>   **6e conte** : Ami de voyageur : une fois par jour 1 action
 
 # NOTA BENE
