@@ -82,3 +82,5 @@ Il rencontrât un groupe hétérogène surprenant qui semblait emmêlé dans les
 > - **Nombre de charges :** test
 > - **Rechargement :** test
 > - **Fonctionnement :** test
+
+# NOTA BENE

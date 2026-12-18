@@ -1,6 +1,6 @@
 # Personnages joueurs
 
-Fiches publiques : seules les sections **Description**, **Histoire** et **Besace** ainsi que l’illustration associée sont publiées.
+Fiches publiques : seules les sections **Description**, **Histoire**, **Besace**, **Loot** et **NOTA BENE** ainsi que l’illustration associée sont publiées.
 
 - [Eliriel](Personnages/Eliriel.md)
 - [Guerenas De MontFaucont](Personnages/Guerenas%20De%20MontFaucont.md)

@@ -52,3 +52,5 @@ Cette révélation résultera sur une confrontation entre Eliriel et Sulfur, bie
 # Loot
 
 - potion
+
+# NOTA BENE

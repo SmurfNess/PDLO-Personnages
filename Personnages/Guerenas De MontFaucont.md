@@ -28,3 +28,5 @@ Guerenas semble avoir fait ses preuves à [[Barkerville]] puisque [[Jak Brightee
 > - **Nombre de charges :** -
 > - **Rechargement :** -
 > - **Fonctionnement :** Permet de contacter tout membre de la guilde dont le nom est connu.
+
+# NOTA BENE

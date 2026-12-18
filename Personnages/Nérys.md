@@ -38,3 +38,5 @@ Nérys a une histoire difficile qu'elle ne partage, comme son nom véritable, qu
 > - **Rechargement :** aucun
 > - **Fonctionnement :** La bouteille contient 6 doses de vin de rose de Goline, la mémé de Carradoon. 
 Le boire vous emmitoufle le coeur d'affection grand-maternelle, vous immunisant au tentative de charme. Il vous rend cependant vulnérable aux grand-mères
+
+# NOTA BENE
