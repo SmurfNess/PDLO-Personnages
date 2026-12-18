@@ -33,8 +33,8 @@ Guerenas semble avoir fait ses preuves à [[Barkerville]] puisque [[Jak Brightee
 > ### Conte du voyageur
 > 
 > - **Description :** Un livre de contes imprégnés de l'essence d'un dieu
-> - **Nombre de charges :** 1D8 par jours
-> - **Rechargement :** 
-> - **Fonctionnement :** ad nauseam
+> - **Nombre de charges :** 1D8 x BM 
+> - **Rechargement :** a  Minuit
+> -
 
 # NOTA BENE
