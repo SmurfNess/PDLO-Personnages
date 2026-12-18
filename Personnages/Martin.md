@@ -26,7 +26,7 @@ Besace surprise.
 
 # Loot
 
-Tu peux avoir travaillé sur un ou deux objets magiques depuis ta dernière apparition n'hésite pas à me balancer les nom par Thibault voyageur !
+Tu peux avoir travaillé sur un objet magique rare ou deux objets magiques peu commun depuis ta dernière apparition n'hésite pas à me balancer les nom par Thibault voyageur !
 
 # NOTA BENE
 
