@@ -26,7 +26,7 @@ Besace surprise.
 
 # Loot
 
-Tu peux avoir travaillé sur un ou deux objets magiques depuis ta dernière apparition n'hésite pas à me balancer les nom par Thibault voyageur
+Tu peux avoir travaillé sur un ou deux objets magiques depuis ta dernière apparition n'hésite pas à me balancer les nom par Thibault voyageur !
 
 # NOTA BENE
 
@@ -108,70 +108,94 @@ Tu disposes de **12 sorts différents actuellement préparés**, dont 2 sorts mi
 ## **Niveau 0 — Sorts mineurs**
 
 
-> [!note] Réparation
+> [!NOTE]
+> **Réparation**
+>
 > 1 minute · Contact
 > Répare un objet cassé ou déchiré, si la dégradation ne dépasse pas 30 cm.
 
-> [!note] Bouffée de poison
+> [!NOTE]
+> **Bouffée de poison**
+>
 > 1 action · 9 m · Attaque +6 - 2d12 poison
-> Projette un nuage toxique sur une créature.
+> Projette un nuage toxique sur une créature. 
 
 ## **Niveau 1**
 
 
-> [!note] Absorption des éléments — _Absorb Elements_
+> [!NOTE]
+> **Absorption des éléments — _Absorb Elements_**
+>
 > 1 réaction · Sur soi
 > Réduit de moitié les dégâts d'acide, de feu, de froid, de foudre ou de tonnerre reçus. Ta prochaine attaque de corps à corps réussie au tour suivant inflige 1d6 dégât supplémentaire du même type.
 
 
 
-> [!note] Catapulte — _Catapult_
+> [!NOTE]
+> **Catapulte — _Catapult_**
+>
 > 1 action · 18 m · Sauvegarde DEX DD 14 · 3d8 contondants
 > Propulse violemment un objet de 0,5 à 2,5 kg sur une trajectoire rectiligne. Il inflige des dégâts en cas de collision.
 
 
-> [!note] Soins — _Cure Wounds_
+> [!NOTE]
+> **Soins — _Cure Wounds_**
+>
 > 1 action · Contact · 2d8+3 PV
 > Restaure les points de vie d'une créature touchée.
 
 
 
-> [!note] Simulacre de vie — _False Life_
+> [!NOTE]
+> **Simulacre de vie — _False Life_**
+>
 > 1 action · Sur soi · 2d4+4 PV temporaires
 > Te confère une réserve supplémentaire de points de vie temporaires.
 
 
 
-> [!note] Projectile magique — _Magic Missile_
+> [!NOTE]
+> **Projectile magique — _Magic Missile_**
+>
 > 1 action · 36 m · 3 × (1d4+1) force
 > Lance trois projectiles qui touchent automatiquement leurs cibles. Tu peux les répartir entre plusieurs ennemis.
 
 
 
-> [!note] Vague tonnante — _Thunderwave_
+> [!NOTE]
+> **Vague tonnante — _Thunderwave_**
+>
 > 1 action · Cube de 4,5 m · Sauvegarde CON DD 14 · 2d8 tonnerre
 > Déclenche une onde de choc qui repousse les créatures de 3 m si elles ratent leur sauvegarde. Demi-dégâts en cas de réussite.
 
 ## **Niveau 2**
 
 
-> [!note] Agrandissement/rapetissement — _Enlarge/Reduce_
+> [!NOTE]
+> **Agrandissement/rapetissement — _Enlarge/Reduce_**
+>
 > 1 action · 9 m · Sauvegarde CON DD 14 si cible non consentante · Concentration · 1 minute
 > - **Agrandissement :** augmente la taille, avantage aux tests et sauvegardes de Force, +1d4 dégâts avec les armes.
 > - **Rapetissement :** réduit la taille, désavantage en Force et −1d4 dégâts avec les armes.
 
 
-> [!note] Métal brûlant — _Heat Metal_
+> [!NOTE]
+> **Métal brûlant — _Heat Metal_**
+>
 > 1 action · 18 m · 2d8 feu · Concentration · 1 minute
 > Chauffe un objet métallique manufacturé. Tu peux réinfliger les dégâts par une action bonus aux tours suivants. La cible peut être forcée de lâcher l'objet ou subir un désavantage à ses attaques et tests de caractéristique.
 
 
-> [!note] Image miroir — _Mirror Image_
+> [!NOTE]
+> **Image miroir — _Mirror Image_**
+>
 > 1 action · Sur soi · 1 minute
 > Crée trois doubles illusoires susceptibles d'intercepter les attaques dirigées contre toi.
 > Ne nécessite pas de concentration.
 
 
-> [!note] Fracassement — _Shatter_
+> [!NOTE]
+> **Fracassement — _Shatter_**
+>
 > 1 action · 18 m · Rayon de 3 m · Sauvegarde CON DD 14 · 3d8 tonnerre
 > Provoque une explosion sonore destructrice. Demi-dégâts en cas de sauvegarde réussie.

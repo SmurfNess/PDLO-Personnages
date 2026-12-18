@@ -21,7 +21,7 @@ Guerenas semble avoir fait ses preuves à [[Barkerville]] puisque [[Jak Brightee
 
 # Loot
 
-> [!note]
+> [!NOTE]
 > ### Anneau de la guilde
 >
 > - **Description :** Une chevalier en fer noirci sertie d'une pierre noire plate

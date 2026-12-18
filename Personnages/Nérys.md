@@ -22,7 +22,7 @@ Nérys a une histoire difficile qu'elle ne partage, comme son nom véritable, qu
 
 # Loot
 
-> [!note]
+> [!NOTE]
 > ### Perle de Perlimpimpim
 >
 > - **Description :** Une perle d'un rouge éclatant semblable à une baie
@@ -30,7 +30,7 @@ Nérys a une histoire difficile qu'elle ne partage, comme son nom véritable, qu
 > - **Rechargement :** -
 > - **Fonctionnement :** tba
 
-> [!note]
+> [!NOTE]
 > ### Bouteille de vin de rose
 >
 > - **Description :** une longue bouteille carré contenant un liquide rosée transparent dans lequel ondule des pétales de rose

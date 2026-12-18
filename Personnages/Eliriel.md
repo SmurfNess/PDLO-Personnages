@@ -31,7 +31,7 @@ Cette révélation résultera sur une confrontation entre Eliriel et Sulfur, bie
 
 # Besace
 
-> [!note]
+> [!NOTE]
 > ### Peau de chamois
 > 
 > - **Nombre de charges :** 5
@@ -40,7 +40,7 @@ Cette révélation résultera sur une confrontation entre Eliriel et Sulfur, bie
 > 
 > 
 
-> [!note]
+> [!NOTE]
 > ### Baguette des secrets
 > 
 > - **Nombre de charges :** 3

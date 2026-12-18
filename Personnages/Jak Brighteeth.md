@@ -28,7 +28,7 @@ Il rencontrât un groupe hétérogène surprenant qui semblait emmêlé dans les
 
 # Besace
 
-> [!note]
+> [!NOTE]
 > ### Bague de l'Oncle
 > 
 > - **Nombre de charges :** aucune
@@ -43,7 +43,7 @@ Il rencontrât un groupe hétérogène surprenant qui semblait emmêlé dans les
 - banane
 - pizza
 
-> [!note]
+> [!NOTE]
 > ### Tutu rose
 >
 > - **Description :** une épée en latex rose
@@ -51,7 +51,7 @@ Il rencontrât un groupe hétérogène surprenant qui semblait emmêlé dans les
 > - **Rechargement :** aucun
 > - **Fonctionnement :** cette épée ne fait rien et disparait si on frappe quelqu'un avec
 
-> [!note]
+> [!NOTE]
 > ### tutu noir
 >
 > - **Description :** un tutu gothique inutile
@@ -59,7 +59,7 @@ Il rencontrât un groupe hétérogène surprenant qui semblait emmêlé dans les
 > - **Rechargement :** 0
 > - **Fonctionnement :** rien
 
-> [!note]
+> [!NOTE]
 > ### tutu vert
 >
 > - **Description :** transparent
@@ -67,7 +67,7 @@ Il rencontrât un groupe hétérogène surprenant qui semblait emmêlé dans les
 > - **Rechargement :** 10
 > - **Fonctionnement :** fait des bruit de pets
 
-> [!note]
+> [!NOTE]
 > ### tutu violet
 >
 > - **Description :** transparent et court
@@ -75,7 +75,7 @@ Il rencontrât un groupe hétérogène surprenant qui semblait emmêlé dans les
 > - **Rechargement :** 1
 > - **Fonctionnement :** fait des bruit de pet
 
-> [!note]
+> [!NOTE]
 > ### test
 >
 > - **Description :** test
