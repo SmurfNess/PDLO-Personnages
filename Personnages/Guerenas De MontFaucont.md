@@ -29,4 +29,12 @@ Guerenas semble avoir fait ses preuves à [[Barkerville]] puisque [[Jak Brightee
 > - **Rechargement :** -
 > - **Fonctionnement :** Permet de contacter tout membre de la guilde dont le nom est connu.
 
+> [!NOTE]
+> ### Conte du voyageur
+> 
+> - **Description :** Un livre de contes imprégnés de l'essence d'un dieu
+> - **Nombre de charges :** 1D8 par jours
+> - **Rechargement :** 
+> - **Fonctionnement :** ad nauseam
+
 # NOTA BENE
