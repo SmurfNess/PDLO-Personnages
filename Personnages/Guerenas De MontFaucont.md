@@ -40,6 +40,6 @@ Guerenas semble avoir fait ses preuves à [[Barkerville]] puisque [[Jak Brightee
 >   **3e conte **: Les dagues d'os : action bonus invoque une dague d'os pour un round, infligeant 2d4dégats psychique (4charges par jour)
 >   **4e conte** : esprit vigilant : une fois par jour - pendant un repos long permet de voyage sous forme éthéré incapable d'interagir avec le monde physique
 >   **5e conte** : Illusion brulante : passif permets aux illusion infligeant des dégat d'infliger des dégats de feu au lieu de dégat psychique
->   **6e conte** : Ami de voyageur : une fois par jour 1 action bonus permet d'invoquer un double illusoire sans contenance sur soi, le double agira en miroir et disparaitra a la fin du tour ou s'il est
+>   **6e conte** : Ami de voyageur : une fois par jour 1 action bonus permet d'invoquer un double illusoire sans contenance sur soi, le double agira en miroir et disparaitra a la fin du tour ou s'il est heurté par quelquechose ou quelqu'un. Guerenas profite d'un avantage tant que le double est présent
 
 # NOTA BENE
