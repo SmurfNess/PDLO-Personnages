@@ -14,7 +14,7 @@ Mais avant d'arriver à laisser cette impression, Jak était un jeune Gobelours,
 Mais un jour, l'assaut fut donné sur une caravane lourdement préparée et Jak ne dut son salut qu'à la découverte d'une bague magique.
 
 Alors que les siens commencèrent à se faire massacrer, la chevalière étincela et Jak se retrouvât dans une pièce confortable et cosi mais fermée.
-C'était la demeure de[[Zhal Amun]], le djinn, enfermé il y a plusieurs siècles par [[Stahlzunft Higar|Stahlzunft]].
+C'était la demeure de[[Zhal Amun]], le djinn, enfermé il y a plusieurs siècles par [[Stahlzunft Valentin|Stahlzunft]].
 
 Bien que d'abord prudent, devant a nature du Djinn peu inquiété par sa nature, Jak tenta de se déchainer pour sortir sous les rires de [[Zhal Amun]].
 
@@ -24,7 +24,7 @@ Jak est un assassin accomplit, un arcaniste de premier ordre et talentueux manip
 
 Aujourd'hui libérer de son école de prestige, s'il aime jouïr des petits comme  des fastueux plaisirs de la vie, il cherche à rendre la pareil à celui qu'il appelle dix ans plus tard, son oncle, le libérer de sa destinée.
 
-Il rencontrât un groupe hétérogène surprenant qui semblait emmêlé dans les fils du destin qui mène à [[Stahlzunft Higar|Stahlzunft]] le responsable de la ruine de son Oncle.
+Il rencontrât un groupe hétérogène surprenant qui semblait emmêlé dans les fils du destin qui mène à [[Stahlzunft Valentin|Stahlzunft]] le responsable de la ruine de son Oncle.
 
 # Besace
 
