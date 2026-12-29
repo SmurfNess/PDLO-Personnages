@@ -33,7 +33,7 @@ Guerenas semble avoir fait ses preuves à [[Barkerville]] puisque [[Jak Brightee
 > ### Conte du voyageur
 > 
 > - **Description :** Un livre de contes imprégnés de l'essence d'un dieu
-> - **Nombre de charges :**  valeBM d8
+> - **Nombre de charges :**  valeur de BM x d8
 > - **Rechargement :** a  Minuit
 > - **1er conte** : Les enfants de Jes - passif - métamorphose
 >   **2e conte** : Confiance incarnée : une fois par jour 1 action  : zone de vérité limité
