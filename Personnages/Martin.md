@@ -30,9 +30,9 @@ Dans leur exploration et fuite du manoir des [[Barkervilles]], le groupe insolit
 > - **Fonctionnement :** Lorsque vous portez cette amulette, vous êtes protégé contre la divination magique. Vous ne pouvez pas être ciblé par une telle magie ou perçu par des capteurs de divination magique.
 
 > [!NOTE]
-> ### Nom
+> ### Pierre Porte-Bonheur
 > 
-> - **Description :** Une amulette en forme de tête animal dont les yeux sontcer
+> - **Description :** Une amulette en forme de tête animal dont les yeux sont sertis d'agathe.
 > - **Fonctionnement :** Si vous portez cette agate polie sur vous, vous gagnez un bonus de +1 aux jets de caractéristique et aux jets de sauvegarde.
 
 # Loot
