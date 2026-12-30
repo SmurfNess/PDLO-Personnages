@@ -35,6 +35,12 @@ Dans leur exploration et fuite du manoir des [[Barkervilles]], le groupe insolit
 > - **Description :** Une amulette en forme de tête animal dont les yeux sont sertis d'agathe.
 > - **Fonctionnement :** Si vous portez cette agate polie sur vous, vous gagnez un bonus de +1 aux jets de caractéristique et aux jets de sauvegarde.
 
+> [!NOTE]
+> ### Pierre de Commandement
+> 
+> - **Description :** Une amulette rouge trouvée dans un lieux étrange.
+> - **Fonctionnement :** Vous octr
+
 # Loot
 
 Tu peux avoir travaillé sur un objet magique rare ou deux objets magiques peu commun depuis ta dernière apparition n'hésite pas à me balancer les nom par Thibault voyageur !
