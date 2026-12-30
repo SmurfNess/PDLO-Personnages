@@ -25,9 +25,17 @@ Dans leur exploration et fuite du manoir des [[Barkervilles]], le groupe insolit
 > [!NOTE]
 > ### Amulette d'antidétection
 > 
-> - **Description :** 
+> - **Description :** Une amulette en forme d'oeil portant des inscriptions magiques
 > 
 > - **Fonctionnement :** Lorsque vous portez cette amulette, vous êtes protégé contre la divination magique. Vous ne pouvez pas être ciblé par une telle magie ou perçu par des capteurs de divination magique.
+
+> [!NOTE]
+> ### Nom
+> 
+> - **Description :** z
+> - **Nombre de charges :** X
+> - **Rechargement :** Y
+> - **Fonctionnement :** ad nauseam
 
 # Loot
 
