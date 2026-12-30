@@ -25,10 +25,9 @@ Dans leur exploration et fuite du manoir des [[Barkervilles]], le groupe insolit
 > [!NOTE]
 > ### Amulette d'antidétection
 > 
-> - **Description :** z
-> - **Nombre de charges :** X
-> - **Rechargement :** Y
-> - **Fonctionnement :** ad nauseam
+> - **Description :** 
+> 
+> - **Fonctionnement :** Lorsque vous portez cette amulette, vous êtes protégé contre la divination magique. Vous ne pouvez pas être ciblé par une telle magie ou perçu par des capteurs de divination magique.
 
 # Loot
 
