@@ -40,7 +40,7 @@ Dans leur exploration et fuite du manoir des [[Barkervilles]], le groupe insolit
 > 
 > - **Description :** Une amulette rouge trouvée dans un lieux étrange.
 > - **Fonctionnement :** Vous octroies l'allégeance du chevalier de métal animé tant que vous êtes à sa portée.
->   Votre constitution passe également à 14 tant que vous portez cette amulette. L'amulette n'a aucun effet sur vous si votre Constitution est de 19 ou plus sans elle.
+>   Votre constitution passe également à 14 tant que vous portez cette amulette. L'amulette n'a aucun effet sur vous si votre Constitution est de 14 ou plus sans elle.
 
 # Loot
 
