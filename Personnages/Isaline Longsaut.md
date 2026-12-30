@@ -49,3 +49,16 @@ Elle sait que la vérité sera difficile. Elle sait que son fils pourrait être 
 
 
 # NOTA BENE
+
+> [!NOTE]
+> ### Combat monté -  [[Isaline Longsaut|Isaline]]
+> 
+> - **Description :** 
+>   _Don général
+>    **Augmentation de caractéristiques.** Augmentez votre Force, Dextérité ou Sagesse de 1, jusqu'à un maximum de 20.
+>    **Symbiose.** Vous pouvez bénéficier des effets de ce don lorsque vous chevauchez votre monture ou lorsque celle-ci se trouve sur votre épaule ou votre tête, à condition qu'aucun de vous deux ne soit Incapable d'agir.
+>    **Percée.** Une fois par tour, lorsque vous ou votre monture, selon lequel de vous deux porte l’autre, vous déplacez d’au moins 6 mètres en ligne droite vers une créature, puis que vous touchez cette créature avec une attaque d’arme de corps à corps au cours du même tour, l’attaque inflige 1d8 dégâts supplémentaires du même type que ceux de l’arme.
+>    **Pas de côté.** Si votre monture est soumise à un effet qui lui permet d’effectuer un jet de sauvegarde de Dextérité pour ne subir que la moitié des dégâts, elle ne subit aucun dégât en cas de réussite et seulement la moitié en cas d’échec. Pour que votre monture bénéficie de cet effet, vous devez la chevaucher et aucun de vous deux ne doit être Neutralisé.
+>    **Déviation.** Une fois par tour, lorsqu’une attaque touche votre monture, vous pouvez subir les dégâts de cette attaque à sa place, en les réduisant de moitié, à condition de ne pas être Neutralisé. Le prochain jet d’attaque effectué contre vous avant le début de votre prochain tour bénéficie de l’Avantage.
+> 
+>
