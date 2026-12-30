@@ -39,7 +39,8 @@ Dans leur exploration et fuite du manoir des [[Barkervilles]], le groupe insolit
 > ### Pierre de Commandement
 > 
 > - **Description :** Une amulette rouge trouvée dans un lieux étrange.
-> - **Fonctionnement :** Vous octr
+> - **Fonctionnement :** Vous octroies l'allégeance du chevalier de métal animé tant que vous êtes à sa portée.
+>   Votre constitution passe également à 14 tant que vous portez ce
 
 # Loot
 
