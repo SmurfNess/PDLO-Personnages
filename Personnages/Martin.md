@@ -32,10 +32,8 @@ Dans leur exploration et fuite du manoir des [[Barkervilles]], le groupe insolit
 > [!NOTE]
 > ### Nom
 > 
-> - **Description :** z
-> - **Nombre de charges :** X
-> - **Rechargement :** Y
-> - **Fonctionnement :** ad nauseam
+> - **Description :** Une amulette en forme de tête animal dont les yeux sontcer
+> - **Fonctionnement :** Si vous portez cette agate polie sur vous, vous gagnez un bonus de +1 aux jets de caractéristique et aux jets de sauvegarde.
 
 # Loot
 
