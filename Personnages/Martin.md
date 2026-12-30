@@ -22,7 +22,13 @@ Dans leur exploration et fuite du manoir des [[Barkervilles]], le groupe insolit
 
 # Besace
 
-Besace surprise.
+> [!NOTE]
+> ### Amulette d'antidétection
+> 
+> - **Description :** z
+> - **Nombre de charges :** X
+> - **Rechargement :** Y
+> - **Fonctionnement :** ad nauseam
 
 # Loot
 
