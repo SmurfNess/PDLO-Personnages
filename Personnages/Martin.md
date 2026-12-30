@@ -36,11 +36,11 @@ Dans leur exploration et fuite du manoir des [[Barkervilles]], le groupe insolit
 > - **Fonctionnement :** Si vous portez cette agate polie sur vous, vous gagnez un bonus de +1 aux jets de caractéristique et aux jets de sauvegarde.
 
 > [!NOTE]
-> ### Pierre de Commandement
+> ### Joyau de Commandement
 > 
 > - **Description :** Une amulette rouge trouvée dans un lieux étrange.
 > - **Fonctionnement :** Vous octroies l'allégeance du chevalier de métal animé tant que vous êtes à sa portée.
->   Votre constitution passe également à 14 tant que vous portez ce
+>   Votre constitution passe également à 14 tant que vous portez cette amulette. L'amulette n'a aucun effet sur vous si votre Constitution est de 19 ou plus sans elle.
 
 # Loot
 
